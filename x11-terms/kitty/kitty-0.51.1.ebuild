@@ -34,8 +34,8 @@ EGO_SUM=(
 	"github.com/hexops/gotextdiff v1.0.3"
 	"github.com/hexops/gotextdiff v1.0.3/go.mod"
 	"github.com/jessevdk/go-flags v1.4.0/go.mod"
-	"github.com/klauspost/compress v1.20.3"
-	"github.com/klauspost/compress v1.20.3/go.mod"
+	"github.com/klauspost/compress v1.20.4"
+	"github.com/klauspost/compress v1.20.4/go.mod"
 	"github.com/klauspost/cpuid/v2 v2.2.10"
 	"github.com/klauspost/cpuid/v2 v2.2.10/go.mod"
 	"github.com/kovidgoyal/dbus v0.0.0-20250519011319-e811c41c0bc1"
@@ -98,8 +98,8 @@ EGO_SUM=(
 
 go-module_set_globals
 
-SRC_URI="https://github.com/kovidgoyal/kitty/releases/download/v0.51.0/kitty-0.51.0.tar.xz -> kitty-0.51.0.tar.xz
-https://direct.funtoo.org/4b/8d/f9/4b8df97efade296e927f459e1e6d5033968e70cffd9ebe68c98d332f2b43cfe204fae0178faa18c932c61d26865aa8ea064e2d405edec9c9a2f7385adeb70187 -> kitty-0.51.0-funtoo-go-bundle-756484099d674b02c19410218760f6d0e1d10128d9d9d1e5ca68bfb90fba010e08ca8e7574b21fa597a5c9292f8fccde80f72e4e550abe22968b3f4d7f8a4ab8.tar.gz"
+SRC_URI="https://github.com/kovidgoyal/kitty/releases/download/v0.51.1/kitty-0.51.1.tar.xz -> kitty-0.51.1.tar.xz
+https://direct.funtoo.org/ee/2b/55/ee2b5537e69cd7bdc6f64e36ffe9b985023228199361977011485ae829aec18f877c6de0730497aa60020227d35d311f28e7e5c540f0aaf7d99504415d78fe2d -> kitty-0.51.1-funtoo-go-bundle-d01716a46c4f02634a4993f2d52a1361a893ee9faac03d8a9b0ad70fbdcef75ff8dc3af5b35cc02145e771ee41e1131feffb366f95c2c2b9cbcd6ebea6574bc2.tar.gz"
 KEYWORDS="next"
 
 DESCRIPTION="If you live in the terminal, kitty is made for you! Cross-platform, fast, feature-rich, GPU based."
