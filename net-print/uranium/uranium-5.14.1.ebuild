@@ -10,7 +10,7 @@ inherit cmake distutils-r1
 
 DESCRIPTION="A Python framework for building 3D printing related applications"
 HOMEPAGE="https://github.com/Ultimaker/Uranium"
-SRC_URI="https://github.com/Ultimaker/Uranium/tarball/1da09067406231d057e5415a4f3638dcc43754ce -> Uranium-5.14.0-1da0906.tar.gz"
+SRC_URI="https://github.com/Ultimaker/Uranium/tarball/e69d82f9f61c428f52f00550047773d5385ea60b -> Uranium-5.14.1-e69d82f.tar.gz"
 
 LICENSE="LGPL-3"
 SLOT="0"
