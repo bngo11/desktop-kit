@@ -1,0 +1,15 @@
+BDEPEND=python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] >=dev-python/gpep517-6[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] >=dev-python/setuptools-62.3.3[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] dev-python/wheel[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+DEFINED_PHASES=compile configure install prepare test
+DESCRIPTION=A full-featured, hackable tiling window manager written in Python
+EAPI=7
+HOMEPAGE=http://www.qtile.org/
+IUSE=python_targets_python3_14 python_targets_python3_12
+KEYWORDS=*
+LICENSE=MIT
+RDEPEND=x11-libs/cairo[X,xcb(+)] x11-libs/pango x11-libs/libnotify media-sound/pulseaudio dev-python/setuptools_scm[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] >=dev-python/cairocffi-1.6.0-r1[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] >=dev-python/cffi-1.1.0[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] >=dev-python/six-1.4.1[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] >=dev-python/xcffib-0.8.1[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] dev-python/dbus-next[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)] python_targets_python3_14? ( dev-lang/python:3.14 ) python_targets_python3_12? ( dev-lang/python:3.12 ) >=dev-lang/python-exec-2:=[python_targets_python3_14(-)?,python_targets_python3_12(-)?,-python_single_target_python3_14(-),-python_single_target_python3_12(-)]
+REQUIRED_USE=|| ( python_targets_python3_14 python_targets_python3_12 )
+RESTRICT=test
+SLOT=0
+SRC_URI=https://api.github.com/repos/qtile/qtile/tarball/v0.38.0 -> qtile-0.38.0.tar.gz
+_eclasses_=distutils-r1	6e1f768d946e16ef48112e370ef9d101	eapi8-dosym	cd7d420bb5be5ee079f27239ce76b8f5	multibuild	1265b030aac34ef54c0229d934bba638	multilib	d410501a125f99ffb560b0c523cd3d1e	multiprocessing	cac3169468f893670dac3e7cb940e045	python-r1	e186fb90f2840e77f52d16994e218c4f	python-utils-r1	052a30a720da8eeb2b02de31c5d84208	toolchain-funcs	e0d829078731b201984b8e02bfddd4e8
+_md5_=c9635a58df4b50c4c54ae12bbb8aa526

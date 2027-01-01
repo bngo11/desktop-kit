@@ -1,0 +1,13 @@
+BDEPEND=dev-lang/sassc
+DEFINED_PHASES=install unpack
+DEPEND=x11-libs/gtk+:3 gtk2? ( x11-themes/gtk-engines x11-themes/gtk-engines-murrine )
+DESCRIPTION=A flat Material Design theme for GTK
+EAPI=7
+HOMEPAGE=https://github.com/vinceliuice/vimix-gtk-themes
+IUSE=gtk2
+KEYWORDS=*
+LICENSE=GPL-3
+RDEPEND=x11-libs/gtk+:3 gtk2? ( x11-themes/gtk-engines x11-themes/gtk-engines-murrine )
+SLOT=0
+SRC_URI=https://github.com/vinceliuice/vimix-gtk-themes/tarball/b86cf48cdae482d3c70aad99b4576a3546695ad0 -> vimix-gtk-themes-2025.06.20-b86cf48.tar.gz
+_md5_=e14ba7914f92f395c6a4de58c1eded1d
