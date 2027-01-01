@@ -1,0 +1,6 @@
+cups_pk_helper_rule:
+  generator: gnu-1
+  packages:
+    - cups-pk-helper:
+        base_url: https://www.freedesktop.org/software/cups-pk-helper/releases/
+        compression: xz
