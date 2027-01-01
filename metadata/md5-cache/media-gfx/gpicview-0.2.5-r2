@@ -8,5 +8,5 @@ LICENSE=GPL-2
 RDEPEND=virtual/jpeg:0 x11-libs/gtk+:3
 SLOT=0
 SRC_URI=mirror://sourceforge/lxde/gpicview-0.2.5.tar.xz
-_eclasses_=xdg	c7ba313ea1eaf266f95cc6235f7d6a07	xdg-utils	14d00d009167652b1fa363e55effe213
+_eclasses_=xdg	ebab6c5495b71dbdc738843dbc97b71e	xdg-utils	91bb690f22373080fa695be019b7ef94
 _md5_=4af6c364c6a85627c4a29723d3c42ee2
