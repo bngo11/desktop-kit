@@ -6,7 +6,7 @@ PYTHON_COMPAT=( python3+ )
 inherit distutils-r1
 
 DESCRIPTION="Deduplicated, encrypted, authenticated and compressed backups"
-HOMEPAGE="None https://pypi.org/project/borgbackup/"
+HOMEPAGE="https://borgbackup.org/ https://pypi.org/project/borgbackup/"
 SRC_URI="https://files.pythonhosted.org/packages/62/5b/aec6c069840f64f744d661c5eea1c648d407bebb836b2e12d8a3b9939bb4/borgbackup-1.4.5.tar.gz -> borgbackup-1.4.5.tar.gz"
 
 DEPEND="
@@ -23,7 +23,7 @@ RDEPEND="
 	dev-python/packaging[${PYTHON_USEDEP}]"
 IUSE="libressl"
 SLOT="0"
-LICENSE=""
+LICENSE="BSD"
 KEYWORDS="*"
 S="${WORKDIR}/borgbackup-1.4.5"
 
