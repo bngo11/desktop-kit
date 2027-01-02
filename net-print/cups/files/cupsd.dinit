@@ -1,0 +1,6 @@
+type = process
+command = /usr/sbin/cupsd -f -c /etc/cups/cupsd.conf -s /etc/cups/cups-files.conf
+smooth-recovery = true
+depends-on: local.target
+depends-on: network.target
+waits-for: dbus

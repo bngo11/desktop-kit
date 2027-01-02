@@ -2,7 +2,7 @@
 
 EAPI=7
 
-inherit autotools linux-info xdg multilib-minimal optfeature pam toolchain-funcs user systemd
+inherit autotools dinit linux-info xdg multilib-minimal optfeature pam toolchain-funcs user systemd
 
 MY_PV="${PV/_beta/b}"
 MY_PV="${MY_PV/_rc/rc}"
@@ -242,6 +242,7 @@ multilib_src_install_all() {
 	cp "${FILESDIR}"/cupsd.init.d-r4 "${T}"/cupsd || die
 	sed -i -e "s/@neededservices@/${neededservices}/" "${T}"/cupsd || die
 	doinitd "${T}"/cupsd
+	dinit_newservice "${FILESDIR}"/cupsd.dinit cupsd
 
 	if use pam ; then
 		rm "${ED}"/etc/pam.d/${PN} || die
